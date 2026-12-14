@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SutureLabVR.uproject
+!/Source/
+Source/**
+!Source/**/
+!Source/**/*.h
+!Source/**/*.cpp
+!Source/**/*.cs
